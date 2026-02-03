@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <title>replit</title>
+        <link href="style.css" rel="stylesheet" type="text/css" />  
+    </head>
+    <body>
+        <!--lets try using various headings and paragraph-->
+        <b>Welcome to book club.... lets start reading</b><br>
+
+        <strong>Welcome to book club.... lets start reading</strong><br>
+
+        <i>Welcome to book club.... lets start reading</i><br>
+
+        <em>Welcome to book club.... lets start reading</em><br>
+
+        <mark>Welcome to book club.... lets start reading</mark><br>
+
+        <del>Welcome to book club.... lets start reading</del><br>
+
+        Welcome to <sup>book club</sup>.... lets start <sub>reading</sub><br>
+        </body>
+</html>
